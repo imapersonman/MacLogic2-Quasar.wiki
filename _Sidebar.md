@@ -6,7 +6,7 @@
 * [Interface Overview](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Interface-Overview)
     * [Problem Browser](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Problem-Browser)
     * [Custom Problem Dialog](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Custom-Problem-Dialog)
-    * [Current Problem View]()
+    * [Current Problem View](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Current-Problem-View)
     * [Tactics Sidebar]()
     * [Derivations View]()
     * [Finished Proof View]()
