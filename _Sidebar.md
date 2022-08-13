@@ -1,4 +1,4 @@
-* [Introduction]()
+* [Introduction](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Introduction)
     * [Purpose of this Guide]()
     * [What is MacLogic II?]()
     * [What was MacLogic?]()
