@@ -1,1 +1,1 @@
-# Introduction
+Welcome to the MacLogic II User Guide!
