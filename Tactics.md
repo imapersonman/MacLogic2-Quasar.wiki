@@ -15,7 +15,7 @@ TODO
 ## Existential Elimination
 
 # Tactics that Look in the Conclusion
-## Implication Elimination
+## Implication Introduction
 ## And Introduction
 ## Not Introduction
 ## Double Negation
