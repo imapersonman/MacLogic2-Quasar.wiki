@@ -2,7 +2,7 @@
     * [Purpose of this Guide](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Purpose-of-this-Guide)
     * [MacLogic II Description](https://github.com/imapersonman/MacLogic2-Quasar/wiki/MacLogic-II-Description)
     * [The Original MacLogic](https://github.com/imapersonman/MacLogic2-Quasar/wiki/The-Original-MacLogic)
-    * [How to Read this Guide]()
+    * [How to Read this Guide](https://github.com/imapersonman/MacLogic2-Quasar/wiki/How-to-Read-this-Guide)
 * [Interface Overview]()
     * [Problem Browser]()
     * [Custom Problem Dialog]()
