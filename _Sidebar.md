@@ -4,7 +4,7 @@
     * [The Original MacLogic](https://github.com/imapersonman/MacLogic2-Quasar/wiki/The-Original-MacLogic)
     * [How to Read this Guide](https://github.com/imapersonman/MacLogic2-Quasar/wiki/How-to-Read-this-Guide)
 * [Interface Overview](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Interface-Overview)
-    * [Problem Browser]()
+    * [Problem Browser](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Problem-Browser)
     * [Custom Problem Dialog]()
     * [Current Problem View]()
     * [Tactics Sidebar]()
