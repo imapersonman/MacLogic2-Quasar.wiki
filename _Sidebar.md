@@ -1,5 +1,5 @@
 * [Introduction](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Introduction)
-    * [Purpose of this Guide](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Purpose-of-this-Guide)
+    * [Purpose of this Guide](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Introduction#purpose-of-this-guide)
     * [MacLogic II Description](https://github.com/imapersonman/MacLogic2-Quasar/wiki/MacLogic-II-Description)
     * [The Original MacLogic](https://github.com/imapersonman/MacLogic2-Quasar/wiki/The-Original-MacLogic)
     * [How to Read this Guide](https://github.com/imapersonman/MacLogic2-Quasar/wiki/How-to-Read-this-Guide)
