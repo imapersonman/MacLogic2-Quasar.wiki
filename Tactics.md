@@ -15,7 +15,13 @@ TODO
 ## Existential Elimination
 
 # Tactics that Look in the Conclusion
+
 ## Implication Introduction
+
+Propositional Variables: $X, Y$.
+&amp;
+Sequent to prove: $A_1, ..., X \& Y, ..., A_n \vdash C$.
+
 ## And Introduction
 ## Not Introduction
 ## Double Negation
