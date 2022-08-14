@@ -37,5 +37,5 @@
         * [Propositional Sequents and Theorems](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Tactics#propositional-sequents-and-theorems)
         * [Alphabetic Variance](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Tactics#alphabetic-variance)
         * [Quantifier Shift](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Tactics#quantifier-shift)
-* [Appendix 1 - Tactic Dialogs]()
+* [Appendix 1 - Tactic Dialogs](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Appendix-1---Tactic-Dialogs)
 * [Appendix 2 - Example Tactic Scripts]()
