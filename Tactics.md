@@ -3,7 +3,7 @@ TODO
 # Categories
 * [Tactics that Look in the Assumptions](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Tactics#tactics-that-look-in-the-assumptions)
 * [Tactics that Look in the Conclusion](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Tactics#tactics-that-look-in-the-conclusion)
-* [Tactics That Look in the Assumptions and Conclusion](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Tactics#tactics-that-look-in-the-assumptions-and-conclusion)
+* [Tactics That Look in the Assumptions and the Conclusion](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Tactics#tactics-that-look-in-the-assumptions-and-conclusion)
 * [Sequent or Theorem Introduction](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Tactics#tactics-that-introduce-sequents-or-theorems)
 
 # Tactics that Look in the Assumptions
@@ -24,7 +24,7 @@ TODO
 ## Universal Introduction
 ## Existential Introduction
 
-# Tactics that Look in the Assumptions and Conclusion
+# Tactics that Look in the Assumptions and the Conclusion
 ## Biconditional Elimination
 
 # Tactics that Introduce Sequents or Theorems
