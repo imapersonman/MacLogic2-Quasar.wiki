@@ -31,7 +31,7 @@
         * [Right Or Introduction](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Tactics#right-or-introduction)
         * [Universal Introduction](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Tactics#universal-introduction)
         * [Existential Introduction](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Tactics#existential-introduction)
-    * [Tactics That Look in the Assumptions and Conclusion](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Tactics#tactics-that-look-in-the-assumptions-and-the-conclusion)
+    * [Tactics That Look in the Assumptions and the Conclusion](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Tactics#tactics-that-look-in-the-assumptions-and-the-conclusion)
         * [Biconditional Definition](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Tactics#biconditional-definition)
     * [Tactics that Introduce Sequents or Theorems](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Tactics#tactics-that-introduce-sequents-or-theorems)
         * [Propositional Sequents and Theorems](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Tactics#propositional-sequents-and-theorems)
