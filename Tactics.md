@@ -25,7 +25,7 @@ TODO
 ## Existential Introduction
 
 # Tactics that Look in the Assumptions and the Conclusion
-## Biconditional Elimination
+## Biconditional Definition
 
 # Tactics that Introduce Sequents or Theorems
 ## Propositional Sequents and Theorems
