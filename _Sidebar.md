@@ -1,7 +1,7 @@
 * [Introduction](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Introduction)
-    * [Purpose of this Guide](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Introduction#purpose-of-this-guide)
     * [MacLogic II Description](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Introduction#maclogic-ii-description)
     * [The Original MacLogic](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Introduction#the-original-maclogic)
+    * [Purpose of this Guide](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Introduction#purpose-of-this-guide)
     * [How to Read this Guide](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Introduction#how-to-read-this-guide)
 * [Interface Overview](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Interface-Overview)
     * [Problem Browser](https://github.com/imapersonman/MacLogic2-Quasar/wiki/Interface-Overview#problem-browser)
